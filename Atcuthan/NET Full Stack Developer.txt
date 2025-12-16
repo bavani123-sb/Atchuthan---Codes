@@ -1,0 +1,111 @@
+NET Full Stack Developer
+--------------------------
+
+A .NET Full Stack Developer is someone who builds both the frontend and backend of an application using Microsoft’s .NET technologies.
+
+They work on the entire application, including UI, APIs, business logic, and database.
+
+ 🎨 Frontend (Client-Side) in .NET Full Stack
+---------------------------------------------------
+
+A .NET Full Stack developer usually uses:
+
+✔ HTML – structure
+✔ CSS – design
+✔ JavaScript – interactivity
+✔ Frameworks:
+
+Angular
+
+React
+
+Blazor (Microsoft’s .NET-based frontend)
+
+⚙️ Backend (Server-Side) using .NET
+----------------------------------------
+
+Backend Technologies:
+
+C#
+
+ASP.NET Core Web API
+
+ASP.NET MVC
+
+🗄️ Database
+------------
+SQL Server
+
+
+Frontend = HTML + CSS + JS + Angular/React/Blazor Backend = C# + ASP.NET Core + APIs
+Database = SQL Server + EF Core
+
+What is html
+------------
+1.HTML (HyperText Markup Language) is the standard language used to create web pages.
+
+2.It tells the browser what to show on the screen.
+
+3.HTML is NOT a programming language
+
+It is a markup language — it uses tags to describe the structure of a webpage.
+
+What does HTML do?
+
+HTML is used to display things like:
+
+Text
+
+Images
+
+Buttons
+
+Links
+
+Forms
+
+Tables
+
+Videos
+
+Everything you see on a webpage starts with HTML.
+
+🧱 Example HTML Code
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <p>This is my first HTML page.</p>
+</body>
+</html>
+
+What this shows in the browser:
+
+A big heading: Hello World
+
+A paragraph: This is my first HTML page.
+
+🏗️ HTML works with:
+----------------------
+
+CSS → for design
+
+JavaScript → for actions/interactive behavior
+
+Together, they build complete websites.
+
+Simple code
+--------------
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <p>This is my first HTML page.</p>
+</body>
+</html>
